@@ -96,10 +96,6 @@ alert icmp any any -> any any (msg:"IDS ICMP PING DETECTED"; itype:8; sid 100000
 The following activities were generated to test the IDS.
 
 - ICMP Ping
-- SSH Connection
-- HTTP Request
-- Nmap Scan
-- Nmap Aggressive Scan
 
 Example:
 
