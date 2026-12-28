@@ -20,7 +20,7 @@ The system continuously monitors network traffic, detects suspicious activities 
 - Create custom detection rules
 - Detect network attacks in real time
 - Monitor alerts using Suricata logs
-- Simulate attacks using Nmap, Ping and SSH
+- Simulate attacks using Nmap and Ping
 - Block malicious IP addresses using iptables
 
 ---
