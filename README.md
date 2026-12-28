@@ -114,10 +114,7 @@ sudo nmap -A 192.168.157.129
 Suricata successfully detected
 
 - ICMP Ping
-- SSH Connection
-- HTTP Requests
-- Nmap Scan
-- DHCP Events
+
 
 Alerts were monitored using
 
