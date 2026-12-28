@@ -104,11 +104,11 @@ The following activities were generated to test the IDS.
 Example:
 
 ```bash
-ping 192.168.1.8
+ping 192.168.157.129
 
-nmap 192.168.1.8
+nmap 192.168.157.129
 
-sudo nmap -A 192.168.1.8
+sudo nmap -A 192.168.157.129
 ```
 
 ---
@@ -136,7 +136,7 @@ sudo tail -f /var/log/suricata/fast.log
 A basic response mechanism was implemented using Linux Firewall.
 
 ```bash
-sudo iptables -A INPUT -s 192.168.1.8 -j DROP
+sudo iptables -A INPUT -s 192.168.157.129 -j DROP
 ```
 
 Verify Rule
@@ -150,45 +150,38 @@ sudo iptables -L
 ## 📸 Screenshots
 
 ### 1. Suricata Installation (Version Information)
-
-![Suricata Installation](installation.png)
+<img width="1717" height="916" alt="suricata install 1" src="https://github.com/user-attachments/assets/077f5ad4-d16f-43e1-a2a7-c8963ffd50be" />
 
 ---
 
 ### 2. Updating Emerging Threats Rules
+<img width="1716" height="910" alt="update 2" src="https://github.com/user-attachments/assets/842dce3b-ede6-4e57-9965-a9c0c9c0a536" />
 
-![Rule Update](Screenshot%202026-07-11%20155359.png)
 
 ---
 
 ### 3. Custom IDS Rules Configuration
+<img width="412" height="48" alt="file creation" src="https://github.com/user-attachments/assets/471ce741-3c1e-4d79-9ce4-b1d9903fdfc7" />
+<img width="1711" height="907" alt="nano new" src="https://github.com/user-attachments/assets/060e28e3-30f9-49ae-9364-baa95bbcc412" />
 
-![Local Rules](Screenshot%202026-07-11%20155629.png)
-
-![Service Status](Screenshot%202026-07-11%20170628.png)
 ---
 
 ### 4. Attack Simulation (Ping & Nmap Scan)
-
-![Attack Simulation](Screenshot%202026-07-11%20164057.png)
+<img width="1715" height="911" alt="ping nmap" src="https://github.com/user-attachments/assets/3ee75775-ccb3-482a-8c87-5bbf902bc002" />
 
 ---
 
 ### 5. Real-Time Alert Detection
+<img width="1722" height="907" alt="successfull" src="https://github.com/user-attachments/assets/8f4f6cc4-cb35-4053-ad3a-8e13bb5b6192" />
 
-![Alert Detection](Screenshot%202026-07-11%20164334.png)
 
 ---
 
 ### 6. Response Mechanism (iptables)
+<img width="1652" height="916" alt="response mechanism" src="https://github.com/user-attachments/assets/c0a9f73b-1efa-4ce9-aeed-34a115099d06" />
 
-![iptables Response](Screenshot%202026-07-11%20165948.png)
 
 ---
-
-
-
-
 ## ✅ Results
 
 Successfully implemented a functional Network Intrusion Detection System capable of:
@@ -213,13 +206,7 @@ Successfully implemented a functional Network Intrusion Detection System capable
 
 ## 👨‍💻 Author
 
-**Ektearul Haque**
-
-B.Sc. in Software Engineering (Major: Cybersecurity)
-
-GitHub: https://github.com/Seajon2002/
-
-LinkedIn: https://www.linkedin.com/in/ektearulhaque/
+**Ghansham Gahine**
 
 ---
 
