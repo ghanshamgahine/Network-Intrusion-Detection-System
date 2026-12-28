@@ -84,19 +84,9 @@ sudo systemctl status suricata
 The following custom rules were implemented.
 
 ```text
-alert icmp any any -> any any (msg:"Ping Detected"; sid:1000001; rev:1;)
+alert icmp any any -> any any (msg:"IDS ICMP PING DETECTED"; itype:8; sid 1000003; rev:1;)
 
-alert tcp any any -> any 22 (msg:"SSH Connection"; sid:1000002; rev:1;)
 
-alert tcp any any -> any 80 (msg:"HTTP Request"; sid:1000003; rev:1;)
-
-alert tcp any any -> any any (flags:S; msg:"Possible Nmap SYN Scan"; sid:1000004; rev:1;)
-
-alert tcp any any -> any 21 (msg:"FTP Connection"; sid:1000005; rev:1;)
-
-alert tcp any any -> any 23 (msg:"Telnet Connection"; sid:1000006; rev:1;)
-
-alert udp any any -> any 53 (msg:"DNS Query"; sid:1000007; rev:1;)
 ```
 
 ---
